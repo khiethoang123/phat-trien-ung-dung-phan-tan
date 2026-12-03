@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PingApi/PingApi.csproj" />
+    <Project Path="src/PingClient/PingClient.csproj" />
+  </Folder>
+</Solution>
