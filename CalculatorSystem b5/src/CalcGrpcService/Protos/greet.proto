@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option csharp_namespace = "CalcGrpc";
+package calc;
+
+// Khai báo dịch vụ Calculator với các thao tác cơ bản
+service Calculator {
+    rpc Add (CalcRequest) returns (CalcReply);
+    rpc Subtract (CalcRequest) returns (CalcReply);
+    rpc Multiply (CalcRequest) returns (CalcReply);
+    rpc Divide (CalcRequest) returns (CalcReply);
+}
+
+// Thông điệp yêu cầu – chứa hai toán hạng a và b
+message CalcRequest {
+    double a = 1;
+    double b = 2;
+}
+
+// Thông điệp phản hồi – chứa kết quả
+message CalcReply {
+    double result = 1;
+}
