@@ -1,0 +1,11 @@
+D:\6.2\src\Messaging.Contracts\bin\Debug\net10.0\Messaging.Contracts.deps.json
+D:\6.2\src\Messaging.Contracts\bin\Debug\net10.0\Messaging.Contracts.dll
+D:\6.2\src\Messaging.Contracts\bin\Debug\net10.0\Messaging.Contracts.pdb
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\Messaging.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\Messaging.Contracts.AssemblyInfoInputs.cache
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\Messaging.Contracts.AssemblyInfo.cs
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\Messaging.Contracts.csproj.CoreCompileInputs.cache
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\Messaging.Contracts.dll
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\refint\Messaging.Contracts.dll
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\Messaging.Contracts.pdb
+D:\6.2\src\Messaging.Contracts\obj\Debug\net10.0\ref\Messaging.Contracts.dll
