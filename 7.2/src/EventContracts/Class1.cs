@@ -1,0 +1,23 @@
+﻿namespace EventContracts;
+
+public static class EventNames
+{
+    public const string Exchange = "demo.events";
+}
+
+public static class RoutingKeys
+{
+    public const string OrderCreated = "order.created";
+    public const string OrderPaid = "order.paid";
+    public const string OrderItemShipped = "order.item.shipped";
+    public const string UserRegistered = "user.registered";
+    public const string UserUpdated = "user.updated";
+}
+
+public record DemoEvent(
+    string EventId,
+    string EventType,
+    string Message,
+    string Version,
+    DateTimeOffset Timestamp
+);

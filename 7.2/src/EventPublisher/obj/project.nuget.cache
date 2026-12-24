@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "z9SCeSk3BUU=",
+  "success": true,
+  "projectFilePath": "D:\\7.2\\src\\EventPublisher\\EventPublisher.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\rabbitmq.client\\7.3.1\\rabbitmq.client.7.3.1.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

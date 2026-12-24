@@ -1,0 +1,11 @@
+D:\7.2\src\EventContracts\bin\Debug\net10.0\EventContracts.deps.json
+D:\7.2\src\EventContracts\bin\Debug\net10.0\EventContracts.dll
+D:\7.2\src\EventContracts\bin\Debug\net10.0\EventContracts.pdb
+D:\7.2\src\EventContracts\obj\Debug\net10.0\EventContracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\7.2\src\EventContracts\obj\Debug\net10.0\EventContracts.AssemblyInfoInputs.cache
+D:\7.2\src\EventContracts\obj\Debug\net10.0\EventContracts.AssemblyInfo.cs
+D:\7.2\src\EventContracts\obj\Debug\net10.0\EventContracts.csproj.CoreCompileInputs.cache
+D:\7.2\src\EventContracts\obj\Debug\net10.0\EventContracts.dll
+D:\7.2\src\EventContracts\obj\Debug\net10.0\refint\EventContracts.dll
+D:\7.2\src\EventContracts\obj\Debug\net10.0\EventContracts.pdb
+D:\7.2\src\EventContracts\obj\Debug\net10.0\ref\EventContracts.dll
